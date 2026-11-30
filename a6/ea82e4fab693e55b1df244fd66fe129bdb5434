@@ -1,0 +1,19 @@
+packages/Storage/Storage/Extensions/ProgressableStreamContent.cs
+  s_8783822fee9b60::t_715c7861165d5c 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a6ea82e4fab693e55b1df244fd66fe129bdb5434",
+  "prompts": {},
+  "sessions": {
+    "s_8783822fee9b60": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "288ebda3-c67a-4963-8afe-16afb2967a9d",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "CW-KieranVelez <kieran.velez@codewizards.co.uk>"
+    }
+  }
+}
