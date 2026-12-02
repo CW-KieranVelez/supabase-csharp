@@ -1,0 +1,56 @@
+packages/Gotrue/Gotrue/Helpers.cs
+  s_21088f7ddc7fdc::t_0291aaad7efd7c 259
+packages/Realtime/Realtime/Client.cs
+  s_21088f7ddc7fdc::t_0cab1aa3c55935 179
+packages/Storage/Storage/StorageFileApi.cs
+  s_21088f7ddc7fdc::t_0291aaad7efd7c 210,248,292,327,641,675,827,846,867
+packages/Storage/Storage/Extensions/HttpClientProgress.cs
+  s_21088f7ddc7fdc::t_0291aaad7efd7c 75,92,96,109,238,382,399,428,441,487,505
+packages/Postgrest/Postgrest/TableWithCache.cs
+  s_21088f7ddc7fdc::t_0291aaad7efd7c 38
+packages/Realtime/Realtime/RealtimeSocket.cs
+  s_21088f7ddc7fdc::t_8fa046702ad06f 688
+packages/Postgrest/Postgrest/Requests/CacheBackedRequest.cs
+  s_21088f7ddc7fdc::t_0291aaad7efd7c 127,163-164,182
+packages/Gotrue/Gotrue/NetworkStatus.cs
+  s_21088f7ddc7fdc::t_0291aaad7efd7c 74,122
+packages/Supabase/Supabase/SupabaseTable.cs
+  s_21088f7ddc7fdc::t_4ab37d068233ba 62,66
+packages/Gotrue/Gotrue/Api.cs
+  s_21088f7ddc7fdc::t_0291aaad7efd7c 255,292,314,617,914,968
+packages/Storage/Storage/StorageBucketApi.cs
+  s_21088f7ddc7fdc::t_0291aaad7efd7c 95,128,153
+packages/Postgrest/Postgrest/Helpers.cs
+  s_21088f7ddc7fdc::t_0291aaad7efd7c 161
+packages/Realtime/Realtime/HttpSend/HttpBroadcaster.cs
+  s_21088f7ddc7fdc::t_87f4d3e5a46839 47
+packages/Gotrue/Gotrue/StatelessClient.cs
+  s_21088f7ddc7fdc::t_0291aaad7efd7c 28,32,35,38,47,55,62,68,83,142,169,203,214,225,236,243,251,258,261,264,276,280,285,291,322,336
+packages/Postgrest/Postgrest/Table.cs
+  s_21088f7ddc7fdc::t_0291aaad7efd7c 520,535
+packages/Postgrest/Postgrest/Client.cs
+  s_21088f7ddc7fdc::t_0291aaad7efd7c 118
+packages/Functions/Functions/Client.cs
+  s_21088f7ddc7fdc::t_81447454e9aea4 246-247
+  s_21088f7ddc7fdc::t_0291aaad7efd7c 91,129,131,152,154,283-284,293
+packages/Gotrue/Gotrue/AdminClient.cs
+  s_21088f7ddc7fdc::t_0291aaad7efd7c 88,97,128,141,157,232
+packages/Gotrue/Gotrue/TokenRefresh.cs
+  s_21088f7ddc7fdc::t_0291aaad7efd7c 137
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a1b8e2ae763814cb7a8dc9b17cb9d62a4fa2ad4c",
+  "prompts": {},
+  "sessions": {
+    "s_21088f7ddc7fdc": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "86796676-c68c-436e-aa32-a57c51b6dbe1",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "CW-KieranVelez <kieran.velez@codewizards.co.uk>"
+    }
+  }
+}
