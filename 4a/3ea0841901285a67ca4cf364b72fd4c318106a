@@ -1,0 +1,26 @@
+packages/Gotrue/Gotrue/SerialGate.cs
+  s_21088f7ddc7fdc::t_23d988bb2cd9eb 1-107
+packages/Gotrue/Gotrue.Tests/Sessions/SerialGateTests.cs
+  s_21088f7ddc7fdc::t_23d988bb2cd9eb 1-155
+packages/Gotrue/Gotrue/Client.cs
+  s_21088f7ddc7fdc::t_0291aaad7efd7c 255-256,299,311,324,333,380,391,437,450,466,482,678,699,707,715,728,734,754,777,826,870,939,995,1015,1148,1160,1172,1202,1212,1239
+  s_21088f7ddc7fdc::t_77bfac8e399ca0 965-966
+  s_21088f7ddc7fdc::t_785b4b4efd7c8b 982-988,992
+  s_21088f7ddc7fdc::t_23d988bb2cd9eb 69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4a3ea0841901285a67ca4cf364b72fd4c318106a",
+  "prompts": {},
+  "sessions": {
+    "s_21088f7ddc7fdc": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "86796676-c68c-436e-aa32-a57c51b6dbe1",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "CW-KieranVelez <kieran.velez@codewizards.co.uk>"
+    }
+  }
+}
