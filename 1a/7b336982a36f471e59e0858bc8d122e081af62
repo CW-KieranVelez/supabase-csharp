@@ -1,0 +1,21 @@
+Directory.Build.props
+  s_21088f7ddc7fdc::t_e81798ffb31c98 50-63
+ShippedSdk.globalconfig
+  s_21088f7ddc7fdc::t_aa2dac07388d62 1-20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1a7b336982a36f471e59e0858bc8d122e081af62",
+  "prompts": {},
+  "sessions": {
+    "s_21088f7ddc7fdc": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "86796676-c68c-436e-aa32-a57c51b6dbe1",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "CW-KieranVelez <kieran.velez@codewizards.co.uk>"
+    }
+  }
+}
