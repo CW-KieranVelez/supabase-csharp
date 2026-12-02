@@ -1,0 +1,23 @@
+packages/Supabase/Supabase.Tests/SupabaseClientCompositionTests.cs
+  s_21088f7ddc7fdc::t_49e380946d5a0d 368-379
+  s_21088f7ddc7fdc::t_f2764d2baca1c4 367
+packages/Supabase/Supabase/Client.cs
+  s_21088f7ddc7fdc::t_4ab37d068233ba 287
+  s_21088f7ddc7fdc::t_1e3e566adadfb5 234-236
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "cd4d17f71489ceba7e87d9feca3893dc5e0d184e",
+  "prompts": {},
+  "sessions": {
+    "s_21088f7ddc7fdc": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "86796676-c68c-436e-aa32-a57c51b6dbe1",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "CW-KieranVelez <kieran.velez@codewizards.co.uk>"
+    }
+  }
+}
